@@ -1,0 +1,352 @@
+
+/* =========================================
+   VEXORA — RESPONSIVE STYLES
+========================================= */
+
+
+/* =========================================
+   TABLETS — MAX 1024px
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .hero {
+        min-height: 650px;
+        padding-top: 100px;
+    }
+
+    .hero h1 {
+        font-size: clamp(3.5rem, 8vw, 6rem);
+    }
+
+    .work-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-image {
+        min-height: 420px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================
+   MOBILE — MAX 768px
+========================================= */
+
+@media (max-width: 768px) {
+
+    /* GENERAL */
+
+    .container {
+        width: 88%;
+    }
+
+    /* HEADER */
+
+    .header {
+        padding: 18px 0;
+    }
+
+    .navigation {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        position: relative;
+    }
+
+    /* LOGO */
+
+    .logo {
+        order: 1;
+    }
+
+    /* HAMBURGER BUTTON */
+
+    .menu-toggle {
+        display: flex;
+        order: 2;
+        margin-left: auto;
+        position: relative;
+        z-index: 120;
+    }
+
+    /* MOBILE NAVIGATION */
+
+    .nav-links {
+        position: static;
+        order: 3;
+
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+
+        width: 100%;
+        margin-top: 20px;
+        padding: 12px 20px;
+
+        background: var(--color-ivory);
+        border: 1px solid var(--color-sand);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        display: block;
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        width: 100%;
+        padding: 16px 0;
+
+        border-bottom: 1px solid var(--color-sand);
+
+        font-size: 0.85rem;
+    }
+
+    .nav-links li:last-child a {
+        border-bottom: none;
+    }
+
+    .nav-cta {
+        display: none;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        position: relative;
+        min-height: auto;
+        padding-top: 90px;
+        padding-bottom: 110px;
+    }
+
+    .hero h1 {
+        font-size: clamp(3rem, 12vw, 4.5rem);
+        letter-spacing: -0.05em;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+    }
+
+
+    /* SECTIONS */
+
+    .section {
+        padding-top: 90px;
+        padding-bottom: 90px;
+    }
+
+    .section-heading {
+        font-size: clamp(2.5rem, 9vw, 3.5rem);
+    }
+
+
+    /* PROJECTS */
+
+    .project-image {
+        min-height: 300px;
+    }
+
+    .project-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+
+    /* ABOUT */
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+
+    /* SERVICES */
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* CONTACT */
+
+    .contact-section {
+        padding-top: 100px;
+        padding-bottom: 100px;
+    }
+
+    .contact-heading {
+        font-size: clamp(3rem, 12vw, 4.5rem);
+    }
+
+
+    /* FOOTER */
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE — MAX 480px
+========================================= */
+
+@media (max-width: 480px) {
+
+    .hero {
+        padding-top: 70px;
+        padding-bottom: 80px;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-topline {
+        font-size: 0.65rem;
+    }
+
+    .button {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .project-image {
+        min-height: 240px;
+    }
+
+    .section {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .contact-heading {
+        font-size: 2.8rem;
+    }
+
+}
+@media (max-width: 768px) {
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        margin-top: 50px;
+    }
+
+    .about-heading h2 {
+        font-size: clamp(2.8rem, 11vw, 4rem);
+    }
+
+    .about-index {
+        margin-top: 24px;
+    }
+
+    .about-text {
+        padding-top: 0;
+    }
+
+}
+@media (max-width: 1024px) {
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        margin-top: 40px;
+    }
+
+    .service-card {
+        min-height: 290px;
+        padding: 25px;
+    }
+
+    .service-card-content {
+        margin-top: 40px;
+    }
+
+    .service-card h3 {
+        font-size: 2rem;
+    }
+
+}
+@media (max-width: 768px) {
+
+    .contact-content {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .contact-main > .eyebrow {
+        margin-bottom: 25px;
+    }
+
+    .contact-heading {
+        font-size: clamp(3.5rem, 13vw, 5rem);
+    }
+
+    .contact-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+        margin-top: 45px;
+    }
+
+    .contact-bottom p {
+        font-size: 0.9rem;
+    }
+
+    .contact-button {
+        width: auto;
+    }
+
+}
+@media (max-width: 768px) {
+
+    .footer {
+        padding-top: 55px;
+        padding-bottom: 25px;
+    }
+
+    .footer-main {
+        flex-direction: column;
+        gap: 40px;
+        padding-bottom: 45px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+}
