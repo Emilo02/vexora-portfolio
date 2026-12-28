@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact — VEXORA | Let's Work Together</title>
+    <meta name="description" content="Have a project in mind? Get in touch with VEXORA and let's create something meaningful together.">
+    <meta name="theme-color" content="#F3EFE8">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/contact.css">
+
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navigation container">
+
+            <a href="index.html" class="logo">
+                VEXORA<span>.</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-links"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html#work">WORK</a></li>
+                <li><a href="index.html#about">ABOUT</a></li>
+                <li><a href="index.html#services">SERVICES</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+
+            <a href="contact.html" class="nav-cta">LET'S TALK ↗</a>
+
+        </nav>
+    </header>
+
+
+    <!-- CONTACT PAGE -->
+    <main class="contact-page container">
+
+        <section class="contact-page-heading">
+
+            <p class="eyebrow">GET IN TOUCH</p>
+
+            <h1>
+                Let's create something
+                <span>meaningful.</span>
+            </h1>
+
+            <p class="contact-page-intro">
+                Have an idea, a project, or simply want to talk?
+                I'd love to hear from you. Tell me a little about
+                what you're working on and let's see how we can
+                bring it to life.
+            </p>
+
+        </section>
+
+
+        <section class="contact-page-grid">
+
+            <!-- CONTACT DETAILS -->
+            <div class="contact-details">
+
+                <div class="contact-detail-item">
+                    <p class="contact-detail-label">EMAIL</p>
+                    <a href="mailto:meet.vexora@gmail.com">
+                        meet.vexora@gmail.com
+                    </a>
+                </div>
+
+                <div class="contact-detail-item">
+                    <p class="contact-detail-label">LOCATION</p>
+                    <p>Poland · Working worldwide</p>
+                </div>
+
+                <div class="contact-detail-item">
+                    <p class="contact-detail-label">FIND ME</p>
+                    <a href="https://github.com/Emilo02" target="_blank" rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+                </div>
+
+            </div>
+
+
+            <!-- CONTACT FORM -->
+            <div class="contact-form-wrapper">
+
+                <p class="contact-form-heading">SEND ME A MESSAGE</p>
+
+                <form
+                    class="contact-form"
+                    id="contact-form"
+                    action="https://formspree.io/f/moewrdll"
+                    method="POST"
+                >
+
+                    <div class="form-group">
+                        <label for="name">YOUR NAME</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="John Smith"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">EMAIL ADDRESS</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="_replyto"
+                            placeholder="john@example.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">SUBJECT</label>
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="What is your project about?"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">YOUR MESSAGE</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            placeholder="Tell me a little about your project..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="button button-dark contact-form-button"
+                    >
+                        <span>Send message ↗</span>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content container">
+
+            <a href="index.html" class="logo">
+                VEXORA<span>.</span>
+            </a>
+
+            <p>Digital experiences crafted with intention.</p>
+
+            <a href="https://github.com/Emilo02" target="_blank" rel="noopener noreferrer">
+                GitHub ↗
+            </a>
+
+            <p class="footer-copyright">
+                © 2026 VEXORA. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
