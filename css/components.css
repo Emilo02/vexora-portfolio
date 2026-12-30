@@ -576,3 +576,368 @@
 .footer-links a:hover {
     color: #39332D;
 }
+
+/* =========================================
+   SELECTED WORK — SIX PROJECT GALLERY
+========================================= */
+
+.work-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 68px 28px;
+    margin-top: 62px;
+}
+
+.work-card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+}
+
+.work-card-visual {
+    --visual-background: #DED6CA;
+    --visual-foreground: #39332D;
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    min-height: 350px;
+    aspect-ratio: 1.35 / 1;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    padding: 23px 25px;
+    border: 1px solid rgba(57, 51, 45, 0.10);
+    background: var(--visual-background);
+    color: var(--visual-foreground);
+    text-decoration: none;
+    transition: transform 0.45s ease, box-shadow 0.45s ease;
+}
+
+.work-card-visual::before,
+.work-card-visual::after {
+    position: absolute;
+    z-index: -1;
+    display: block;
+    content: "";
+    pointer-events: none;
+    transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+.work-card-visual::before {
+    width: 68%;
+    aspect-ratio: 1;
+    right: -17%;
+    bottom: -34%;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    opacity: 0.16;
+}
+
+.work-card-visual::after {
+    width: 48%;
+    aspect-ratio: 1;
+    right: -6%;
+    bottom: -26%;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    opacity: 0.12;
+}
+
+.work-card-visual:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 36px rgba(57, 51, 45, 0.10);
+}
+
+.work-card-visual:hover::before {
+    transform: scale(1.08) translate(-3%, -2%);
+}
+
+.work-card-visual:hover::after {
+    transform: scale(1.13) translate(-4%, -3%);
+}
+
+.work-visual-index,
+.work-visual-caption {
+    display: block;
+    max-width: 75%;
+    font-family: var(--font-body);
+    font-size: 0.58rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    line-height: 1.5;
+}
+
+.work-visual-index {
+    opacity: 0.72;
+}
+
+.work-visual-caption {
+    opacity: 0.7;
+}
+
+.work-visual-wordmark {
+    display: block;
+    max-width: 90%;
+    font-family: var(--font-heading);
+    font-size: clamp(3.2rem, 6vw, 6.2rem);
+    font-weight: 500;
+    letter-spacing: -0.055em;
+    line-height: 0.82;
+}
+
+.work-visual-wordmark span {
+    color: inherit;
+    opacity: 0.62;
+}
+
+.work-visual-open {
+    position: absolute;
+    top: 19px;
+    right: 20px;
+    display: flex;
+    width: 36px;
+    height: 36px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    font-size: 1rem;
+    opacity: 0.78;
+    transition: transform 0.3s ease, background 0.3s ease, color 0.3s ease;
+}
+
+.work-card-visual:hover .work-visual-open {
+    transform: rotate(45deg);
+    background: var(--visual-foreground);
+    color: var(--visual-background);
+}
+
+/* Individual project art directions */
+
+.work-visual-willow {
+    --visual-background: #E8E2D6;
+    --visual-foreground: #354236;
+    background-image: linear-gradient(135deg, rgba(255,255,255,0.24), transparent 58%);
+}
+
+.work-visual-willow::before {
+    width: 74%;
+    right: -16%;
+    bottom: -40%;
+    border-width: 1px;
+    box-shadow: 0 0 0 18px rgba(53, 66, 54, 0.035), 0 0 0 38px rgba(53, 66, 54, 0.025);
+}
+
+.work-visual-willow .work-visual-wordmark {
+    font-style: italic;
+    font-size: clamp(4rem, 7vw, 7rem);
+}
+
+.work-visual-atelier {
+    --visual-background: #24211F;
+    --visual-foreground: #EAE3D8;
+    background-image: linear-gradient(145deg, #302B28, #191817 72%);
+}
+
+.work-visual-atelier::before {
+    width: 66%;
+    right: -18%;
+    bottom: -43%;
+    border-color: #B49A72;
+    opacity: 0.3;
+}
+
+.work-visual-atelier::after {
+    width: 45%;
+    right: -3%;
+    bottom: -34%;
+    border-color: #B49A72;
+    opacity: 0.2;
+}
+
+.work-visual-atelier .work-visual-wordmark {
+    font-size: clamp(3.1rem, 5.4vw, 5.4rem);
+    letter-spacing: 0.035em;
+    line-height: 0.8;
+}
+
+.work-visual-noir {
+    --visual-background: #211F1D;
+    --visual-foreground: #E9E0D3;
+    background-image: linear-gradient(135deg, #37312B, #171615 78%);
+}
+
+.work-visual-noir::before {
+    width: 78%;
+    right: -25%;
+    bottom: -48%;
+    border-color: #B49A72;
+    opacity: 0.36;
+}
+
+.work-visual-noir .work-visual-wordmark {
+    font-size: clamp(3.6rem, 6.5vw, 6rem);
+    letter-spacing: 0.08em;
+}
+
+.work-visual-noir .work-visual-wordmark span {
+    color: #C4A779;
+}
+
+.work-visual-forme {
+    --visual-background: #E7DED2;
+    --visual-foreground: #39332D;
+    background-image: linear-gradient(135deg, #F0EAE1, #D8CBBB);
+}
+
+.work-visual-forme::before {
+    width: 60%;
+    right: -5%;
+    bottom: -39%;
+    border: 1px solid rgba(57, 51, 45, 0.32);
+    box-shadow: 0 0 0 16px rgba(57, 51, 45, 0.035), 0 0 0 34px rgba(57, 51, 45, 0.025);
+}
+
+.work-visual-forme .work-visual-wordmark {
+    font-size: clamp(4rem, 7vw, 6.8rem);
+    letter-spacing: 0.02em;
+}
+
+.work-visual-aurelia {
+    --visual-background: #59604D;
+    --visual-foreground: #F4EFE5;
+    background-image: linear-gradient(135deg, #747762, #343B32 78%);
+}
+
+.work-visual-aurelia::before {
+    width: 72%;
+    right: -18%;
+    bottom: -46%;
+    border-color: #E5D6BD;
+    opacity: 0.28;
+}
+
+.work-visual-aurelia .work-visual-wordmark {
+    font-size: clamp(3.5rem, 6vw, 6rem);
+    letter-spacing: 0.08em;
+}
+
+.work-visual-nexora {
+    --visual-background: #24243B;
+    --visual-foreground: #F3F0FF;
+    background-image: radial-gradient(circle at 78% 72%, rgba(118,101,247,0.52), transparent 35%), linear-gradient(135deg, #34324F, #171927 78%);
+}
+
+.work-visual-nexora::before {
+    width: 70%;
+    right: -18%;
+    bottom: -38%;
+    border-color: #A99BFF;
+    opacity: 0.38;
+    box-shadow: 0 0 0 17px rgba(169,155,255,0.055), 0 0 0 36px rgba(169,155,255,0.035);
+}
+
+.work-visual-nexora::after {
+    width: 42%;
+    right: 0;
+    bottom: -30%;
+    border-color: #53C8A3;
+    opacity: 0.32;
+}
+
+.work-visual-nexora .work-visual-wordmark {
+    font-family: var(--font-body);
+    font-size: clamp(3.4rem, 6.4vw, 6rem);
+    font-weight: 700;
+    letter-spacing: -0.075em;
+}
+
+.work-card-content {
+    display: flex;
+    min-width: 0;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 23px 2px 0;
+}
+
+.work-card-heading {
+    width: 100%;
+}
+
+.work-card-heading .project-category {
+    margin-bottom: 11px;
+    font-size: 0.62rem;
+    line-height: 1.6;
+}
+
+.work-card-heading h3 {
+    margin: 0 0 10px;
+    color: var(--color-dark);
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 3.2vw, 2.8rem);
+    font-weight: 400;
+    letter-spacing: -0.035em;
+    line-height: 1.05;
+}
+
+.work-card-heading .project-description {
+    max-width: 540px;
+    font-size: 0.88rem;
+    line-height: 1.75;
+}
+
+.work-card .project-tags {
+    gap: 8px;
+    margin-top: 0;
+}
+
+.work-card .project-tags span {
+    padding: 7px 11px;
+    font-size: 0.62rem;
+}
+
+.work-card .project-link {
+    margin-top: auto;
+    padding-top: 3px;
+    font-size: 0.65rem;
+}
+
+.project-link-pending {
+    color: var(--color-taupe);
+    border-bottom-style: dashed;
+    border-bottom-color: var(--color-sand);
+    cursor: default;
+    font-size: 0.61rem;
+    letter-spacing: 0.07em;
+}
+
+.project-link-pending:hover {
+    opacity: 1;
+}
+
+/* Four service cards */
+
+.services-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+/* Keyboard accessibility */
+
+.work-card-visual:focus-visible,
+.work-card .project-link:focus-visible,
+.project-link-pending:focus-visible {
+    outline: 2px solid var(--color-dark);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .work-card-visual,
+    .work-card-visual::before,
+    .work-card-visual::after,
+    .work-visual-open {
+        transition: none;
+    }
+}
+
