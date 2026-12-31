@@ -88,10 +88,9 @@
                         <span class="contact-form-index">01 — 05</span>
                     </div>
 
-                    <form class="project-enquiry-form" action="https://formspree.io/f/moewrdll" method="POST">
+                    <form id="project-enquiry-form" class="project-enquiry-form" action="https://formspree.io/f/moewrdll" method="POST">
                         <input type="hidden" name="_subject" value="New project enquiry — VEXORA">
                         <input type="hidden" name="_template" value="table">
-                        <input type="hidden" name="_next" value="https://emilo02.github.io/vexora-portfolio/thank-you.html">
 
                         <div class="form-trap" aria-hidden="true">
                             <label for="contact-company-website">Leave this field empty</label>
@@ -158,7 +157,7 @@
 
                         <div class="contact-form-footer">
                             <p><span>*</span> Required fields. The details help me understand your enquiry before replying.</p>
-                            <button class="contact-submit-button" type="submit">SEND PROJECT ENQUIRY <span>↗</span></button>
+                            <button class="contact-submit-button" type="submit" data-fs-submit-btn>SEND PROJECT ENQUIRY <span>↗</span></button>
                         </div>
                     </form>
                 </div>
@@ -193,5 +192,21 @@
             </div>
         </div>
     </footer>
+
+    <!-- Formspree AJAX: redirect to the VEXORA thank-you page only after success. -->
+    <script>
+        window.formspree = window.formspree || function () {
+            (formspree.q = formspree.q || []).push(arguments);
+        };
+
+        formspree('initForm', {
+            formElement: '#project-enquiry-form',
+            formId: 'moewrdll',
+            onSuccess: function () {
+                window.location.assign('https://emilo02.github.io/vexora-portfolio/thank-you.html');
+            }
+        });
+    </script>
+    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
 </body>
 </html>
